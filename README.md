@@ -89,4 +89,6 @@ traceroute ip 192.168.30.10:
 show ip route: sert à montrer la route qu'on a créer.
 
 ![Capture d'écran 2026-11-12 183146](https://hackmd.io/_uploads/HysrtuQAGx.png)
-copy running-config startup-config startup-config:
+copy : Sert à copier des fichiers d'un emplacement vers un autre.
+running-config : Il s'agit de la configuration en cours d'exécution. Si on éteins ou redémarres l'équipement, tous ce qui à été configuré sera effacé(RAM).
+startup-config : il s'agit du fichier de configuration qui enregistré en mémoire permanente.
